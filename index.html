@@ -1,0 +1,1162 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<title>Dr. Riddhi's Clinic</title>
+	<meta charset="utf-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+
+	<link href="https://fonts.googleapis.com/css?family=Poppins:100,200,300,400,500,600,700,800,900" rel="stylesheet" />
+
+	<link rel="stylesheet" href="css/open-iconic-bootstrap.min.css" />
+	<link rel="stylesheet" href="css/animate.css" />
+
+	<link rel="stylesheet" href="css/owl.carousel.min.css" />
+	<link rel="stylesheet" href="css/owl.theme.default.min.css" />
+	<link rel="stylesheet" href="css/magnific-popup.css" />
+
+	<link rel="stylesheet" href="css/aos.css" />
+
+	<link rel="stylesheet" href="css/ionicons.min.css" />
+
+	<link rel="stylesheet" href="css/flaticon.css" />
+	<link rel="stylesheet" href="css/icomoon.css" />
+	<link rel="stylesheet" href="css/style.css" />
+	<style>
+		/* Modal container */
+		.modal {
+			display: none;
+			position: fixed;
+			z-index: 9999;
+			left: 0;
+			top: 0;
+			width: 100%;
+			height: 100%;
+			overflow: auto;
+			background-color: rgba(0, 0, 0, 0.8);
+		}
+
+		/* Modal content */
+		.modal-content {
+			position: relative;
+			margin: 10% auto;
+			padding: 0;
+			width: 80%;
+			max-width: 800px;
+		}
+
+		/* Video */
+		.modal-content video {
+			width: 100%;
+			height: auto;
+			display: block;
+			border-radius: 8px;
+		}
+
+		@media (max-width: 575.98px) {
+			.ftco-footer {
+				padding: 2rem 1rem;
+				background-size: cover;
+				background-position: center;
+			}
+		}
+
+
+
+
+		/* Ensure video stays behind content but not under the navbar */
+		.bg-video {
+			position: absolute;
+			top: 0;
+			left: 0;
+			width: 100%;
+			object-fit: contain;
+			z-index: -1;
+			height: 130%;
+			margin-top: 120px;
+
+		}
+
+		.br-main {
+			height: 300px;
+		}
+
+		.play-bth {
+			margin-top: 600px;
+			align-items: center;
+		}
+
+
+
+		@media (min-width: 768px) and (max-width: 1024px) {
+			.bg-video {
+				height: 140%;
+			}
+		}
+
+		@media (min-width: 1300px) {
+			.bg-video {
+				height: 100%;
+			}
+			.hero-wrap {
+				min-height: 100vh;
+				/* or any smaller height for mobiles */
+			}
+			.play-bth {
+				margin-top: 90vh;
+				align-items: center;
+			}
+		}
+
+		@media (min-width: 1920px) {
+			.bg-video {
+				height: 100%;
+			}
+			.hero-wrap {
+				min-height: 100vh;
+				/* or any smaller height for mobiles */
+			}
+
+			.play-bth {
+				margin-top: 90vh;
+				align-items: center;
+			}
+
+			
+		}
+
+		@media (min-width: 2500px) {
+			.bg-video {
+				width: 100%;
+				height: 100%;
+			}
+
+		}
+
+
+
+		/* Medium devices (tablets, 768px and up) */
+		@media (max-width: 991.98px) {
+			.bg-video {
+				height: 140%;
+				/* Slightly smaller for tablets */
+			}
+		}
+
+		/* Small devices (landscape phones, 576px to 767px) */
+		@media (max-width: 767.98px) {
+			.bg-video {
+				height: 120%;
+			}
+		}
+
+		/* Extra small devices (portrait phones, <576px) */
+		@media (max-width: 575.98px) {
+			.bg-video {
+				width: 100%;
+				height: 100% !important;
+				object-position: center top;
+				margin-top: 50px;
+				object-fit: contain;
+			}
+
+			.play-bth {
+				margin-top: 180px;
+				align-items: center;
+			}
+
+			.hero-wrap {
+				min-height: 1vh;
+				/* or any smaller height for mobiles */
+			}
+
+			.hero-wrap .overlay {
+				height: 100px !important;
+			}
+		}
+
+
+
+
+
+
+
+
+
+		.scroll-container {
+			overflow-x: auto;
+			scroll-behavior: smooth;
+			white-space: nowrap;
+		}
+
+		.scroll-container::-webkit-scrollbar {
+			height: 8px;
+		}
+
+		.scroll-container::-webkit-scrollbar-thumb {
+			background-color: #aaa;
+			border-radius: 4px;
+		}
+
+		.gallery-img {
+			width: 280px;
+			display: inline-block;
+			margin-right: 1rem;
+		}
+
+		.scroll-container::-webkit-scrollbar {
+			display: none;
+			/* Chrome, Safari */
+		}
+
+		.media-item {
+			height: 200px;
+			width: auto;
+			border-radius: 8px;
+			flex-shrink: 0;
+			object-fit: cover;
+			scroll-snap-align: start;
+			background-color: #000;
+			/* display: block; */
+			vertical-align: middle;
+		}
+	</style>
+
+</head>
+
+<body data-spy="scroll" data-target=".site-navbar-target" data-offset="300">
+	<div class="py-1 bg-black top">
+		<div class="container">
+			<div class="row no-gutters d-flex align-items-start align-items-center px-md-0">
+				<div class="col-lg-12 d-block">
+					<div class="row d-flex">
+						<div class="col-md pr-4 d-flex topper align-items-center">
+							<div class="icon mr-2 d-flex justify-content-center align-items-center">
+								<span class="icon-phone2"></span>
+							</div>
+							<span class="text"> +918329161475 </span>
+						</div>
+						<div class="col-md pr-4 d-flex topper align-items-center text-lg-right justify-content-end">
+							<div class="icon mr-2 d-flex justify-content-center align-items-center">
+								<span class="icon-instagram"></span>
+							</div>
+							<span class="text"> dr_riddhis_homecare </span>
+						</div>						
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+	<nav class="navbar navbar-expand-lg  ftco_navbar  ftco-navbar-light site-navbar-target" id="ftco-navbar">
+		<div class="container">
+			<a class="navbar-brand" href="index.html">
+				<img src="images/1000148850-removebg-preview.png" alt="" width="150" />
+			</a>
+			<button class="navbar-toggler js-fh5co-nav-toggle fh5co-nav-toggle" type="button" data-toggle="collapse"
+				data-target="#ftco-nav" aria-controls="ftco-nav" aria-expanded="false" aria-label="Toggle navigation">
+				<span class="oi oi-menu"></span> Menu
+			</button>
+
+			<div class="collapse navbar-collapse" id="ftco-nav">
+				<ul class="navbar-nav nav ml-auto">
+					<li class="nav-item active">
+						<a href="#home-section" class="nav-link"><span>Home</span></a>
+					</li>
+					<li class="nav-item">
+						<a href="#about-section" class="nav-link"><span>About</span></a>
+					</li>
+					<li class="nav-item dropdown">
+						<a href="" class="nav-link dropdown-toggle" id="treatmentDropdown" role="button"
+							data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+							<span>Treatment</span>
+						</a>
+						<div class="dropdown-menu" aria-labelledby="treatmentDropdown">
+							<a class="dropdown-item" href="diabetes.html">Diabetes</a>
+							<a class="dropdown-item" href="asthma.html">Asthma</a>
+							<a class="dropdown-item" href="thyroid.html">Thyroid</a>
+							<a class="dropdown-item" href="womens-health.html">Women’s Health</a>
+							<a class="dropdown-item" href="arthritis.html">Arthritis</a>
+							<a class="dropdown-item" href="infertility.html">Infertility</a>
+							<a class="dropdown-item" href="sinus.html">Sinus</a>
+							<a class="dropdown-item" href="skin.html">Skin</a>
+							<a class="dropdown-item" href="hair-loss.html">Hair Loss</a>
+							<a class="dropdown-item" href="allergy.html">Allergy</a>
+							<a class="dropdown-item" href="migraine.html">Migraine Headache</a>
+							<a class="dropdown-item" href="hypertension.html">Hypertension</a>
+							<a class="dropdown-item" href="spondylitis.html">Spondylitis</a>
+							<a class="dropdown-item" href="children-diseases.html">Children Diseases</a>
+						</div>
+					</li>
+					<li class="nav-item">
+						<a href="#doctor-section" class="nav-link"><span>Gallery</span></a>
+					</li>
+					<li class="nav-item">
+						<a href="#blog-section" class="nav-link"><span>Blog</span></a>
+					</li>
+					<li class="nav-item">
+						<a href="#contact-section" class="nav-link"><span>Contact</span></a>
+					</li>
+					<li class="nav-item cta mr-md-2">
+						<a href="appointment.html" class="nav-link">Appointment</a>
+					</li>
+				</ul>
+			</div>
+		</div>
+	</nav>
+
+
+	<section class="hero-wrap " data-section="home" data-stellar-background-ratio="0.5">
+		<!-- Video Background -->
+		<video autoplay muted loop playsinline id="heroVideo" class="bg-video">
+			<source src="images/vieo4.mp4" type="video/mp4" />
+			Your browser does not support the video tag.
+		</video>
+
+		<!-- Dark Overlay -->
+		<div class="overlay"></div>
+
+		<div class="container">
+			<div class="row  no-gutters slider-text  align-items-center justify-content-start"
+				data-scrollax-parent="true">
+				<div class="col-md-12  ftco-animate">
+					<div class=" ">
+
+						<p style="text-align: center;">
+							<button data-toggle="modal" data-target="#exampleModal"
+								class="btn btn-primary py-2 px-3 py-md-3 px-md-4 play-bth">Play</button>
+						</p>
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+
+
+
+	<!-- Modal -->
+	<div class="modal fade" id="exampleModal" tabindex="-1" role="dialog" aria-labelledby="exampleModalLabel"
+		aria-hidden="true">
+		<div class="modal-dialog" role="document">
+			<div class="modal-content">
+				<div class="modal-header">
+					<button type="button" class="close" data-dismiss="modal" aria-label="Close">
+						<span aria-hidden="true">&times;</span>
+					</button>
+				</div>
+				<div class="modal-body">
+					<video id="modalVideo" controls autoplay>
+						<source src="images/vieo4.mp4" type="video/mp4" />
+						Your browser does not support the video tag.
+					</video>
+				</div>
+
+			</div>
+		</div>
+	</div>
+
+
+
+
+
+	<!-- <section class="ftco-section ftco-no-pt ftco-no-pb ftco-services-2 bg-white">
+		<div class="container">
+			<div class="row d-flex">
+				<div class="col-md-7 py-5">
+					<div class="py-lg-5">
+						<div class="row justify-content-center pb-5">
+							<div class="col-md-12 heading-section ftco-animate">
+								Your Journey to Better Health
+
+							</div>
+						</div>
+						<div class="row">
+							<div class="col-md-6 d-flex align-self-stretch ftco-animate">
+								<div class="media block-6 services d-flex">
+									<div class="icon justify-content-center align-items-center d-flex">
+										<span class="flaticon-doctor"></span>
+									</div>
+									<div class="media-body pl-md-4">
+										<h3 class="heading mb-3">SIGN-UP</h3>
+										<p>Register and select an affordable plan.</p>
+									</div>
+								</div>
+							</div>
+							<div class="col-md-6 d-flex align-self-stretch ftco-animate">
+								<div class="media block-6 services d-flex">
+									<div class="icon justify-content-center align-items-center d-flex">
+										<span class="flaticon-doctor"></span>
+									</div>
+									<div class="media-body pl-md-4">
+										<h3 class="heading mb-3">CONSULTATION</h3>
+										<p>
+											Our team will consult you over the call, video and
+											analyse your complaints.
+										</p>
+									</div>
+								</div>
+							</div>
+							<div class="col-md-6 d-flex align-self-stretch ftco-animate">
+								<div class="media block-6 services d-flex">
+									<div class="icon justify-content-center align-items-center d-flex">
+										<span class="flaticon-ambulance"></span>
+									</div>
+									<div class="media-body pl-md-4">
+										<h3 class="heading mb-3">GET MEDICINES</h3>
+										<p>
+											Your medicines at your door-step along with the diet
+											tips.
+										</p>
+									</div>
+								</div>
+							</div>
+							<div class="col-md-6 d-flex align-self-stretch ftco-animate">
+								<div class="media block-6 services d-flex">
+									<div class="icon justify-content-center align-items-center d-flex">
+										<span class="flaticon-stethoscope"></span>
+									</div>
+									<div class="media-body pl-md-4">
+										<h3 class="heading mb-3">REGULAR FOLLOW-UPS</h3>
+										<p>Timely & Proactive follow-ups to your health.</p>
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+				<div class="col-md-5 d-flex">
+					<div class="appointment-wrap bg-white p-4 p-md-5 d-flex align-items-center">
+						<form action="#" class="appointment-form ftco-animate">
+							<h3>Consultation</h3>
+							<div class="">
+								<div class="form-group">
+									<input type="text" class="form-control" placeholder="First Name" />
+								</div>
+								<div class="form-group">
+									<input type="text" class="form-control" placeholder="Last Name" />
+								</div>
+							</div>
+							<div class="">
+								<div class="form-group">
+									<div class="form-field">
+										<div class="select-wrap">
+											<div class="icon">
+												<span class="ion-ios-arrow-down"></span>
+											</div>
+											<select name="" id="" class="form-control">
+												<option value="">Select Treatment</option>
+												<option value="Diabetes">Diabetes</option>
+												<option value="">Thyroid</option>
+												<option value="">Women's Health</option>
+												<option value="">Arthritis</option>
+												<option value="">Infertility</option>
+												<option value="">Sinusitis</option>
+												<option value="">Hypertension</option>
+												<option value="">Other Services</option>
+											</select>
+										</div>
+									</div>
+								</div>
+								<div class="form-group">
+									<input type="text" class="form-control" placeholder="Phone" />
+								</div>
+							</div>
+							<div class="">
+								<div class="form-group">
+									<div class="input-wrap">
+										<div class="icon">
+											<span class="ion-md-calendar"></span>
+										</div>
+										<input type="text" class="form-control appointment_date" placeholder="Date" />
+									</div>
+								</div>
+								<div class="form-group">
+									<div class="input-wrap">
+										<div class="icon">
+											<span class="ion-ios-clock"></span>
+										</div>
+										<input type="text" class="form-control appointment_time" placeholder="Time" />
+									</div>
+								</div>
+							</div>
+							<div class="">
+								<div class="form-group">
+									<textarea name="" id="" cols="30" rows="2" class="form-control"
+										placeholder="Message"></textarea>
+								</div>
+								<div class="form-group">
+									<input type="submit" value="Enquiry" class="btn btn-secondary py-3 px-4" />
+								</div>
+							</div>
+						</form>
+					</div>
+				</div>
+			</div>
+		</div>
+	</section> -->
+
+	<section class="ftco-section mt-5" >
+
+		<div class="container">
+			<div class="row justify-content-center">
+				<div class="col-md-9 text-center">
+					<h2>Book an appointment starting at just ₹1000</h2>
+
+					<p class="mb-0">
+						<a href="appointment.html" class="btn btn-primary px-4 py-3"> Appointment</a>
+					</p>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<section class="ftco-section ftco-no-pt ftco-no-pb" id="department-section">
+		<div class="container-fluid px-0">
+			<div class="row no-gutters">
+				<div class="col-md-12">
+					<div class="row no-gutters">
+						<div class="col-md-3">
+							<div class="department-wrap p-4 ftco-animate">
+								<div class="text p-2 text-center">
+									<div class="icon">
+										<span class="flaticon-stethoscope"></span>
+									</div>
+									<h3><a href="diabetes.html">Diabetes</a></h3>
+
+								</div>
+							</div>
+							<div class="department-wrap p-4 ftco-animate">
+								<div class="text p-2 text-center">
+									<div class="icon">
+										<span class="flaticon-stethoscope"></span>
+									</div>
+									<h3><a href="thyroid.html">Thyroid</a></h3>
+
+								</div>
+							</div>
+							<div class="department-wrap p-4 ftco-animate">
+								<div class="text p-2 text-center">
+									<div class="icon">
+										<span class="flaticon-stethoscope"></span>
+									</div>
+									<h3><a href="womens-health.html">Women's Health</a></h3>
+
+								</div>
+							</div>
+
+						</div>
+
+						<div class="col-md-3">
+							<div class="department-wrap p-4 ftco-animate">
+								<div class="text p-2 text-center">
+									<div class="icon">
+										<span class="flaticon-stethoscope"></span>
+									</div>
+									<h3><a href="arthritis.html">Arthritis</a></h3>
+
+								</div>
+							</div>
+							<div class="department-wrap p-4 ftco-animate">
+								<div class="text p-2 text-center">
+									<div class="icon">
+										<span class="flaticon-stethoscope"></span>
+									</div>
+									<h3><a href="infertility.html">Infertility</a></h3>
+
+								</div>
+							</div>
+							<div class="department-wrap p-4 ftco-animate">
+								<div class="text p-2 text-center">
+									<div class="icon">
+										<span class="flaticon-stethoscope"></span>
+									</div>
+									<h3><a href="sinus.html">Sinusitis</a></h3>
+
+								</div>
+							</div>
+						</div>
+
+						<div class="col-md-3">
+							<div class="department-wrap p-4 ftco-animate">
+								<div class="text p-2 text-center">
+									<div class="icon">
+										<span class="flaticon-stethoscope"></span>
+									</div>
+									<h3><a href="skin.html">Skin</a></h3>
+
+								</div>
+							</div>
+							<div class="department-wrap p-4 ftco-animate">
+								<div class="text p-2 text-center">
+									<div class="icon">
+										<span class="flaticon-stethoscope"></span>
+									</div>
+									<h3><a href="hair-loss.html">Hair</a></h3>
+
+								</div>
+							</div>
+							<div class="department-wrap p-4 ftco-animate">
+								<div class="text p-2 text-center">
+									<div class="icon">
+										<span class="flaticon-stethoscope"></span>
+									</div>
+									<h3><a href="asthma.html">Asthma</a></h3>
+
+								</div>
+							</div>
+						</div>
+
+						<div class="col-md-3">
+							<div class="department-wrap p-4 ftco-animate">
+								<div class="text p-2 text-center">
+									<div class="icon">
+										<span class="flaticon-stethoscope"></span>
+									</div>
+									<h3><a href="allergy.html">Allergy</a></h3>
+
+								</div>
+							</div>
+
+
+							<div class="department-wrap p-4 ftco-animate">
+								<div class="text p-2 text-center">
+									<div class="icon">
+										<span class="flaticon-stethoscope"></span>
+									</div>
+									<h3><a href="hypertension.html">Hypertension</a></h3>
+
+								</div>
+							</div>
+							<div class="department-wrap p-4 ftco-animate">
+								<div class="text p-2 text-center">
+									<div class="icon">
+										<span class="flaticon-stethoscope"></span>
+									</div>
+									<h3><a href="migraine.html">Migraine</a></h3>
+
+								</div>
+							</div>
+						</div>
+					</div>
+					<div class="row no-gutters">
+						<div class="col-md-3">
+							<div class="department-wrap p-4 ftco-animate">
+								<div class="text p-2 text-center">
+									<div class="icon">
+										<span class="flaticon-stethoscope"></span>
+									</div>
+									<h3><a href="children-diseases.html">Children Diseases</a></h3>
+
+								</div>
+							</div>							
+
+						</div>
+
+						<div class="col-md-3">
+							<div class="department-wrap p-4 ftco-animate">
+								<div class="text p-2 text-center">
+									<div class="icon">
+										<span class="flaticon-stethoscope"></span>
+									</div>
+									<h3><a href="spondylitis.html">Spondylitis</a></h3>
+
+								</div>
+							</div>
+							
+						</div>
+
+					
+
+					
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<section class="ftco-counter img ftco-section ftco-no-pt ftco-no-pb" id="about-section">
+		<div class="container">
+			<div class="row d-flex">
+				<div class="col-md-6 col-lg-5 d-flex">
+					<div class="img d-flex align-self-stretch align-items-center"
+						style="background-image: url(images/drriddhi3.jpg)"></div>
+				</div>
+				<div class="col-md-6 col-lg-7 pl-lg-5 py-md-5">
+					<div class="py-md-5">
+						<div class="row justify-content-start pb-3">
+							<div class="col-md-12 heading-section ftco-animate p-4 p-lg-5">
+								<h3 class="mb-4">Dr. Riddhi Nagda (Dedhia)</h3>
+								<p style="color: #000;">
+									Meet Dr. Riddhi Nagda (Dedhia) – a visionary homeopathic doctor with 8+ years of experience
+									and an 80% cure rate. Having treated over 5,000 patients, she holds an MD and BHMS
+									in Homeopathy and specializes in complex conditions like skin disorders, PCOD,
+									infertility, asthma, bronchitis, digestive issues, and arthritis. Dr. Nagda combines
+									precision and compassion to deliver holistic healing and empower patients to reclaim
+									their well-being.
+								</p>
+								<p>
+									<a href="profile.html" class="btn btn-primary py-3 px-4">View Profile</a>
+								</p>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+
+
+
+	<section class="ftco-section" id="doctor-section">
+		<div class="container-fluid px-5">
+			<div class="row justify-content-center mb-5 pb-2">
+				<div class="col-md-8 text-center heading-section ftco-animate">
+					<h2 class="mb-4">Healing with Homeopathy</h2>
+					<p>A visual journey through the essence of homeopathy</p>
+				</div>
+			</div>
+			<!-- Scrollable Image Container -->
+			<div id="gallery" class="scroll-container">
+				<img src="images/20250603_140053_0000.png" alt="1" class="img-fluid rounded gallery-img">
+				<img src="images/20250603_140203_0000.png" alt="2" class="img-fluid rounded gallery-img">
+				<img src="images/20250603_135655_0000.png" alt="3" class="img-fluid rounded gallery-img">
+				<img src="images/20250603_135739_0000.png" alt="4" class="img-fluid rounded gallery-img">
+				<img src="images/20250603_135908_0000.png" alt="4" class="img-fluid rounded gallery-img">
+				<img src="images/20250603_135949_0000.png" alt="4" class="img-fluid rounded gallery-img">
+				<img src="images/20250603_135558_0000.png" alt="4" class="img-fluid rounded gallery-img">
+				<img src="images/20250603_134628_0000.png" alt="4" class="img-fluid rounded gallery-img">
+				<img src="images/20250603_134545_0000.png" alt="4" class="img-fluid rounded gallery-img">
+				<img src="images/20250603_134455_0000.png" alt="4" class="img-fluid rounded gallery-img">
+				<img src="images/20250603_134345_0000.png" alt="4" class="img-fluid rounded gallery-img">
+				<img src="images/20250603_134317_0000.png" alt="4" class="img-fluid rounded gallery-img">
+				<img src="images/20250603_133804_0000.png" alt="4" class="img-fluid rounded gallery-img">
+				<img src="images/20250603_133523_0000.png" alt="4" class="img-fluid rounded gallery-img">
+				<img src="images/20250603_133323_0000.png" alt="4" class="img-fluid rounded gallery-img">
+				<video autoplay muted loop playsinline controls class="media-item">
+					<source src="images/20250603_135446_0001.mp4" type="video/mp4" />
+					Your browser does not support the video tag.
+				</video>
+				<video autoplay muted loop playsinline controls class="media-item">
+					<source src="images/gallary_1.mp4" type="video/mp4" />
+					Your browser does not support the video tag.
+				</video>
+				<video autoplay muted loop playsinline controls class="media-item">
+					<source src="images/gallary_2.mp4" type="video/mp4" />
+					Your browser does not support the video tag.
+				</video>
+				<video autoplay muted loop playsinline controls class="media-item">
+					<source src="images/gallary_3.mp4" type="video/mp4" />
+					Your browser does not support the video tag.
+				</video>
+				<video autoplay muted loop playsinline controls class="media-item">
+					<source src="images/gallary_4.mp4" type="video/mp4" />
+					Your browser does not support the video tag.
+				</video>
+				<video autoplay muted loop playsinline controls class="media-item">
+					<source src="images/gallary_5.mp4" type="video/mp4" />
+					Your browser does not support the video tag.
+				</video>
+				<video autoplay muted loop playsinline controls class="media-item">
+					<source src="images/gallary_6.mp4" type="video/mp4" />
+					Your browser does not support the video tag.
+				</video>
+				<video autoplay muted loop playsinline controls class="media-item">
+					<source src="images/gallary_7.mp4" type="video/mp4" />
+					Your browser does not support the video tag.
+				</video>
+				<video autoplay muted loop playsinline controls class="media-item">
+					<source src="images/gallary_8.mp4" type="video/mp4" />
+					Your browser does not support the video tag.
+				</video>
+				<video autoplay muted loop playsinline controls class="media-item">
+					<source src="images/gallary_9.mp4" type="video/mp4" />
+					Your browser does not support the video tag.
+				</video>
+
+			</div>
+			<!-- Buttons -->
+			<div class="text-center mb-3">
+				<button class="btn btn-primary me-2" onclick="scrollGallery(-1)">
+					< </button>
+						<button class="btn btn-primary" onclick="scrollGallery(1)"> > </button>
+			</div>
+		</div>
+	</section>
+
+	<section class="ftco-section img ftco-counter" style="background-image: url(images/nbg_3.jpg)">
+		<div class="container">
+			<div class="row d-flex align-items-center">
+				<div class="col-md-5  heading-section heading-section-white">
+					<!-- <span class="subheading">facts</span> -->
+					<h2 class="mb-4">Over 5,100 patients trust us</h2>
+					<p class="mb-0">
+						<a href="appointment.html" class="btn btn-white px-4 py-3">Start Treatment</a>
+					</p>
+				</div>
+				<div class="col-12 col-md-7">
+					<div class="row pt-4">
+						<div class="col-6 col-sm-6 d-flex justify-content-center counter-wrap ftco-animate mb-4">
+							<div class="block-18 text-center">
+								<div class="text">
+									<strong class="number" data-number="8">0</strong>
+									<span>Years of Experienced</span>
+								</div>
+							</div>
+						</div>
+						<div class="col-6 col-sm-6 d-flex justify-content-center counter-wrap ftco-animate mb-4">
+							<div class="block-18 text-center">
+								<div class="text">
+									<strong class="number" data-number="4500">0</strong>
+									<span>Happy Patients</span>
+								</div>
+							</div>
+						</div>
+						
+					</div>
+				</div>
+
+			</div>
+		</div>
+	</section>
+
+
+
+
+	<!-- <section class="ftco-section bg-light" id="blog-section">
+		<div class="container">
+			<div class="row justify-content-center mb-5 pb-5">
+				<div class="col-md-10 heading-section text-center ftco-animate">
+					<h2 class="mb-4">Get Every Single Updates Here</h2>
+					<p>
+
+					</p>
+				</div>
+			</div>
+			<div class="row d-flex">
+				<div class="col-md-4 ftco-animate">
+					<div class="blog-entry">
+						<a href="blog-single.html" class="block-20" style="background-image: url('images/image_1.jpg');">
+              </a>
+						<div class="text d-block">
+							<div class="meta mb-3">
+								<div><a href="#">June 9, 2019</a></div>
+							</div>
+							<h3 class="heading">
+								<a href="#">Scary Thing That You Don’t Get Enough Sleep</a>
+							</h3>
+							<p>
+								Far far away, behind the word mountains, far from the
+								countries Vokalia and Consonantia, there live the blind texts.
+							</p>
+							<p>
+								<a href="blog-single.html" class="btn btn-primary py-2 px-3">Read more</a>
+							</p>
+						</div>
+					</div>
+				</div>
+
+
+
+				<div class="col-md-4 ftco-animate">
+					<div class="blog-entry">
+
+						<div class="text d-block">
+							<div class="meta mb-3">
+								<div><a href="#">June 9, 2019</a></div>
+							</div>
+							<h3 class="heading">
+								<a href="#">Scary Thing That You Don’t Get Enough Sleep</a>
+							</h3>
+							<p>
+								Far far away, behind the word mountains, far from the
+								countries Vokalia and Consonantia, there live the blind texts.
+							</p>
+							<p>
+								<a href="blog-single.html" class="btn btn-primary py-2 px-3">Read more</a>
+							</p>
+						</div>
+					</div>
+				</div>
+
+				<div class="col-md-4 ftco-animate">
+					<div class="blog-entry">
+
+						<div class="text d-block">
+							<div class="meta mb-3">
+								<div><a href="#">June 9, 2019</a></div>
+							</div>
+							<h3 class="heading">
+								<a href="#">Scary Thing That You Don’t Get Enough Sleep</a>
+							</h3>
+							<p>
+								Far far away, behind the word mountains, far from the
+								countries Vokalia and Consonantia, there live the blind texts.
+							</p>
+							<p>
+								<a href="blog-single.html" class="btn btn-primary py-2 px-3">Read more</a>
+							</p>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</section> -->
+
+
+
+	<section class="ftco-section testimony-section img" style="background-image: url(images/nbg_3.jpg)">
+		<div class="overlay"></div>
+		<div class="container">
+			<div class="row justify-content-center pb-3">
+				<div class="col-md-7 text-center heading-section heading-section-white ftco-animate">
+					<span class="subheading">Read testimonials</span>
+					<h2 class="mb-4">Our Patients Says</h2>
+				</div>
+			</div>
+			<div class="row ftco-animate justify-content-center">
+				<div class="col-md-12">
+					<div class="carousel-testimony owl-carousel ftco-owl">
+						<div class="item">
+							<div class="testimony-wrap text-center py-4 pb-5">
+								<div class="text px-4">
+									<p class="mb-4">
+										Hey hi!
+										Viaan is doing much better now, especially after starting his medicine for
+										worms. He still has a runny nose, probably because it’s hard to keep him away
+										from cold things in this weather. But overall, his health has improved a lot,
+										and even his dry skin issue has gotten better.
+									</p>
+									<p class="name">Dhvani Dharod</p>
+									<span class="position">Patients</span>
+								</div>
+							</div>
+						</div>
+						<div class="item">
+							<div class="testimony-wrap text-center py-4 pb-5">
+								<div class="text px-4">
+									<p class="mb-4">
+										Dr.Riddhi has been awesome doctor.It was great experience.I got incredible
+										results.
+										Her patience,guidance and knowledge helped me a lot.She guided me in embracing
+										healthier lifestyle.Her expertise goes beyond the scale.I would strongly
+										recommend her.
+									</p>
+									<p class="name">Diptee Sarvankar</p>
+									<span class="position">Patients</span>
+								</div>
+							</div>
+						</div>
+						<div class="item">
+							<div class="testimony-wrap text-center py-4 pb-5">
+								<div class="text px-4">
+									<p class="mb-4">
+										I have been seeing Dr. Riddhi for several months, and I highly recommend her.
+										She is incredibly patient and attentive, always taking the time to listen to
+										every detail of my concerns. Her calm demeanour immediately puts you at ease,
+										and she ensures that she fully understands your symptoms before prescribing the
+										right treatment.
+									</p>
+									<p class="name">Janice Rodrigues</p>
+									<span class="position">Patients</span>
+								</div>
+							</div>
+						</div>
+						<div class="item">
+							<div class="testimony-wrap text-center py-4 pb-5">
+								<div class="text px-4">
+									<p class="mb-4">
+										Dr.Riddhi takes proper care of the feedback of her patients while treatment. She
+										listens to her patients very patiently before prescribing medicines..I got in
+										touch with Dr.Riddhi for treatment of my mother and she has got much relief from
+										her ailments..very much satisfied..Thanks Dr.Riddhi..
+									</p>
+									<p class="name">Tushar Ghosh</p>
+									<span class="position">Patients</span>
+								</div>
+							</div>
+						</div>
+						<div class="item">
+							<div class="testimony-wrap text-center py-4 pb-5">
+								<div class="text px-4">
+									<p class="mb-4">
+										Dr. Riddhi takes the time to patiently listen to and diagnose the patient. She
+										enquiries about each and every aspect in detail to ascertain the root cause of
+										the health problem and advises on the treatment/medication accordingly. I am
+										very satisfied with the treatment given to me and I completely recommend her
+										services.
+									</p>
+									<p class="name">Devansh Gadda</p>
+									<span class="position">Patients</span>
+								</div>
+							</div>
+						</div>
+						<div class="item">
+							<div class="testimony-wrap text-center py-4 pb-5">
+								<div class="text px-4">
+									<p class="mb-4">
+										We have been taking treatment from Dr Riddhi since the past 3 years. Homeopathy
+										is the best form of medicine. From simple cold to any kind infections, Dr Riddhi
+										is our first call. Very kind and professional
+									</p>
+									<p class="name">silver line</p>
+									<span class="position">Patients</span>
+								</div>
+							</div>
+						</div>
+						<div class="item">
+							<div class="testimony-wrap text-center py-4 pb-5">
+								<div class="text px-4">
+									<p class="mb-4">
+										Dr. Riddhi is a very good and capable doctor. She is not only a good doctor but
+										also a good person. She takes time to listen to your concerns, attempts to
+										understand your feelings, comforts you too.
+									</p>
+									<p class="name">urvi patel</p>
+									<span class="position">Patients</span>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+
+
+
+
+	<!-- loader -->
+	<div id="ftco-loader" class="show fullscreen">
+		<svg class="circular" width="48px" height="48px">
+			<circle class="path-bg" cx="24" cy="24" r="22" fill="none" stroke-width="4" stroke="#eeeeee" />
+			<circle class="path" cx="24" cy="24" r="22" fill="none" stroke-width="4" stroke-miterlimit="10"
+				stroke="#F96D00" />
+		</svg>
+	</div>
+
+	<footer class="ftco-footer ftco-section img  contact-section" id="contact-section"
+		style="background-image: url(images/footer-bg.jpg);">
+		<div class="overlay"></div>
+		<div class="container-fluid px-md-5">
+			<div class="row mb-5">
+				<div class="col-md">
+					<div class="ftco-footer-widget mb-2">
+						<h2 class="ftco-heading-2">Follow Us</h2>
+						<ul class="ftco-footer-social list-unstyled mt-5">
+							<li class="ftco-animate"><a href="#"><span class="icon-twitter"></span></a></li>
+							<li class="ftco-animate"><a href="#"><span class="icon-facebook"></span></a></li>
+							<li class="ftco-animate"><a href="https://www.instagram.com/dr.riddhis_homeocare/?igsh=eW5uMnBwemYweWk1&utm_source=qr#"><span
+										class="icon-instagram"></span></a></li>
+						</ul>
+					</div>
+				</div>
+				<div class="col-md">
+					<div class="ftco-footer-widget mb-2 ml-md-4">
+						<h2 class="ftco-heading-2">Treatment </h2>
+						<ul class="list-unstyled">
+							<li><a href="diabetes.html"><span class="icon-long-arrow-right mr-2"></span>Diabetes</a>
+							</li>
+							<li><a href="arthritis.html"><span class="icon-long-arrow-right mr-2"></span>Arthritis</a>
+							</li>
+							<li><a href="skin.html"><span class="icon-long-arrow-right mr-2"></span>Skin</a></li>
+							<li><a href="womens-health.html"><span class="icon-long-arrow-right mr-2"></span>Women’s
+									Health</a></li>
+							<li><a href="children-diseases.html"><span
+										class="icon-long-arrow-right mr-2"></span>Children Diseases</a></li>
+							<li><a href="hair-loss.html"><span class="icon-long-arrow-right mr-2"></span>Hair Loss</a>
+							</li>
+						</ul>
+					</div>
+				</div>
+				<div class="col-md">
+					<div class="ftco-footer-widget mb-2 ml-md-4">
+						<h2 class="ftco-heading-2">Quick Links</h2>
+					            <ul class="list-unstyled">
+              <li><a href="index.html"><span class="icon-long-arrow-right mr-2"></span>Home</a></li>
+              <li><a href="index.html#about-section"><span class="icon-long-arrow-right mr-2"></span>About</a></li>
+              <li><a href="index.html#doctor-section"><span class="icon-long-arrow-right mr-2"></span>Gallery</a></li>
+              <li><a href="terms.html"><span class="icon-long-arrow-right mr-2"></span>Terms and Conditions</a></li>
+              <li><a href="refund.html"><span class="icon-long-arrow-right mr-2"></span>Refund Policy</a></li>
+              <li><a href="privacy.html"><span class="icon-long-arrow-right mr-2"></span>Privacy Policy</a></li>
+              <li><a href="index.html#contact-section"><span class="icon-long-arrow-right mr-2"></span>Contact</a></li>
+            </ul>
+					</div>
+				</div>
+
+				<div class="col-md">
+					<div class="ftco-footer-widget mb-2">
+						<h2 class="ftco-heading-2">Get in Touch</h2>
+						<div class="block-23 mb-3">
+							<ul>
+								<li><a target="_blank" href="https://g.co/kgs/Q3dCLCm"><span
+											class="icon icon-map-marker"></span><span class="text">Shop 3&4 ,955,
+											shantaram building, Wadala, Mumbai, Maharashtra
+											400031</span></a></li>
+								<li><a arget="_blank" href="https://g.co/kgs/YxrvSR5"><span
+											class="icon icon-map-marker"></span><span class="text">Nilgiri building,
+											C/101, Station Rd, Nalasopara West, Mumbai, Maharashtra 401203</span></a>
+								</li>
+								<li><a href="#"><span class="icon icon-phone"></span><span
+											class="text">+918329161475</span></a></li>
+								<li><a href="#"><span class="icon icon-envelope pr-4"></span><span
+											class="text">info@drriddhishomeopathy.com</span></a></li>
+
+							</ul>
+						</div>
+					</div>
+				</div>
+			</div>
+			<p>This Website is made with <i class="icon-heart color-danger" aria-hidden="true"></i> by <a href="https://dlume.com" target="_blank">D'Lume</a></p>
+
+		</div>
+	</footer>
+
+	<script src="js/jquery.min.js"></script>
+	<script src="js/jquery-migrate-3.0.1.min.js"></script>
+	<script src="js/popper.min.js"></script>
+	<script src="js/bootstrap.min.js"></script>
+	<script src="js/jquery.easing.1.3.js"></script>
+	<script src="js/jquery.waypoints.min.js"></script>
+	<script src="js/jquery.stellar.min.js"></script>
+	<script src="js/owl.carousel.min.js"></script>
+	<script src="js/jquery.magnific-popup.min.js"></script>
+	<script src="js/aos.js"></script>
+	<script src="js/jquery.animateNumber.min.js"></script>
+	<script src="js/scrollax.min.js"></script>
+	<script
+		src="https://maps.googleapis.com/maps/api/js?key=AIzaSyBVWaKrjvy3MaE7SQ74_uJiULgl1JY0H2s&sensor=false"></script>
+	<script src="js/google-map.js"></script>
+
+	<script src="js/main.js"></script>
+	<script>
+		const gallery = document.getElementById('gallery');
+
+		function scrollGallery(direction) {
+			const scrollAmount = 590; // px
+			gallery.scrollBy({ left: direction * scrollAmount, behavior: 'smooth' });
+		}
+
+		const video = document.getElementById('heroVideo');
+		if (video) {
+			video.pause();
+			video.currentTime = 0;
+			video.muted = true;
+			video.play().catch(err => {
+				console.warn("Video autoplay failed:", err);
+			});
+		}
+
+		$('#exampleModal').on('hidden.bs.modal', function () {
+			var video = document.getElementById('modalVideo');
+			video.pause();
+			video.currentTime = 0; // Optional: Reset to start
+		});
+
+		// Auto scroll every 3 seconds
+
+	</script>
+
+
+
+</body>
+
+</html>

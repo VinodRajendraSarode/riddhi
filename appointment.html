@@ -37,6 +37,9 @@
 			border-color: #28a745;
 		}
 
+		
+
+
 		.radio-margin {
 			margin-right: 1rem;
 		}
@@ -214,14 +217,14 @@
 						<!-- Radio Options -->
 						<div class="form-group mb-3 d-flex gap-3">
 							<div class="radio-margin">
-								<input type="radio" class="btn-check" name="booking_type" id="option1"
-									autocomplete="off" checked required>
-								<label class="btn btn-outline-secondary" for="option1">In Clinic</label>
+								<input type="radio" class="btn-check" name="booking_type" id="in_clinic" value="In Clinic"
+									autocomplete="off"  required>
+								<label class="btn btn-outline-secondary" for="in_clinic">In Clinic</label>
 							</div>
 							<div class="radio-margin">
-								<input type="radio" class="btn-check" name="booking_type" id="option2"
+								<input type="radio" class="btn-check" name="booking_type" id="online" value="Online"
 									autocomplete="off">
-								<label class="btn btn-outline-secondary" for="option2">Online</label>
+								<label class="btn btn-outline-secondary" for="online">Online</label>
 							</div>
 							<div class="radio-margin" id="charges">
 								<label id="charges-label">Charges ₹1000</label>
@@ -269,6 +272,8 @@
 	<script src="js/main.js"></script>
 	<script>
 
+		
+
 		document.getElementById('payment-type').addEventListener('change', function () {
 			const selected = this.value;
 			let amount = 1000; // default for national
@@ -284,8 +289,30 @@
 		});
 
 	</script>
+	<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
 
 	<script>
+		
+		const radios = document.querySelectorAll('input[name="booking_type"]');
+		const labels = document.querySelectorAll('.radio-label');
+
+		radios.forEach(radio => {
+			const selected = document.querySelector('input[name="booking_type"]:checked');
+			 console.log(selected);
+				radio.addEventListener('change', () => {
+					const selected = document.querySelector('input[name="booking_type"]:checked');
+					console.log(selected);
+					// remove active from all labels
+					labels.forEach(label => label.classList.remove('active'));
+					 $(".radio-label").removeClass("active");
+					 selectedselected
+					
+					// add active to selected label
+					const selectedLabel = document.querySelector(`label[for="${radio.id}"]`);
+					selectedLabel.classList.add('active');
+				});
+		});
+		
 		document.getElementById('paymentForm').addEventListener('submit', async function (e) {
 			e.preventDefault();
 

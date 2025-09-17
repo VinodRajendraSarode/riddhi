@@ -18,12 +18,13 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST') {
     $bookingType = $_POST['booking_type'] ?? 'in_clinic';
     $paymentType = $_POST['payment_type'] ?? 'national';
 
-    $amount = ($paymentType == 'international') ? 2 : 1;
+    $amount = ($paymentType == 'international') ? 2000 : 1000;
     $amountInPaise = $amount * 100;
 
     $transactionId = uniqid("ORD_");
     $callbackUrl = "https://drriddhishomeopathy.com/callback.php";
-    $redirectUrl = "https://drriddhishomeopathy.com/thankyou.html";
+    $redirectUrl = "https://drriddhishomeopathy.com/redirect.php?merchantOrderId=" . urlencode($merchantOrdId);
+
 
 
     // Step 3: Save to DB as PENDING
@@ -31,14 +32,15 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST') {
     $conn->connect_error;
 
     $stmt = $conn->prepare("INSERT INTO phonepe_payments 
-    (name, email, mobile, age, gender, merchantOrderId, payment_type, amount, phonepe_txn_id,  status) 
-    VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, 'PENDING')");
+    (name, email, mobile, booking_type, age, gender, merchantOrderId, payment_type, amount, phonepe_txn_id,  status) 
+    VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, 'PENDING')");
 
     $stmt->bind_param(
-        "sssssssds",
+        "ssssssssds",
         $name,
         $email,
         $mobile,
+        $bookingType,
         $age,
         $gender,
         $merchantOrdId,
